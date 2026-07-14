@@ -34,7 +34,7 @@ export GEMINI_API_KEY=your_key_here
 
 Then inside the shell:
 ```
-ai list all c files and count them
+ai list all the c files in this directory and count them
 ```
 
 The shell will suggest a command and ask for confirmation before running it.
